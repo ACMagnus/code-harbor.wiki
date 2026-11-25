@@ -10,6 +10,7 @@ CodeHarbor 是一个基于 GitHub Discussions 的中文编程社区：**提问�
 - [Discussions](https://github.com/ACMagnus/code-harbor/discussions)
 - [Q&A 提问](https://github.com/ACMagnus/code-harbor/discussions/categories/q-a)
 - [Show and tell](https://github.com/ACMagnus/code-harbor/discussions/categories/show-and-tell)
+- [Code Review 模板](https://github.com/ACMagnus/code-harbor/discussions/6)
 - [每周挑战 #001](https://github.com/ACMagnus/code-harbor/discussions/5)
 
 ## 七个板块
