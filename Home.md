@@ -12,7 +12,7 @@ CodeHarbor 是一个基于 GitHub Discussions 的中文编程社区：**提问�
 - [Show and tell](https://github.com/ACMagnus/code-harbor/discussions/categories/show-and-tell)
 - [每周挑战 #001](https://github.com/ACMagnus/code-harbor/discussions/5)
 
-## 六个板块
+## 七个板块
 
 | 板块 | 用途 |
 | --- | --- |
@@ -20,6 +20,7 @@ CodeHarbor 是一个基于 GitHub Discussions 的中文编程社区：**提问�
 | General | 自我介绍、日常交流、学习打卡 |
 | Q&A | 报错、选型、学习路径、代码问题 |
 | Show and tell | 项目、Demo、截图、踩坑复盘 |
+| Code Review | 贴代码、求 review、给具体建议 |
 | Ideas | 社区功能、活动形式、板块建议 |
 | Polls | 投票、选题、技术栈小调查 |
 
